@@ -77,7 +77,7 @@ function Videos() {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
         viewport={{ once: true }}
-        className="text-4xl font-extrabold text-green-800 text-center mb-10"
+        className="text-3xl font-bold text-green-700 text-center mb-10"
       >
         Vídeos em Destaque
       </motion.h1>
@@ -136,24 +136,24 @@ export default function Home() {
   // Substitua por URLs públicas de imagens.
 
   // URL da Imagem Principal (Substitua por sua imagem real de 900x450)
-  const mainImageUrl = "src/assets/pexels-vincent-ma-janssen-2561628.jpg";
+  const mainImageUrl = "https://images2.imgbox.com/db/80/RZjt8pNy_o.jpg";
 
   // Adicionando a propriedade 'imageUrl' às notícias secundárias
   const outrasNoticias = [
     {
       title: "Atividades culturais e rodas de conversa",
       text: "O encontro contará com apresentações artísticas e espaços de debate sobre justiça climática e antirracismo.",
-      imageUrl: "src/assets/pexels-life-matters-3043471-4614160.jpg",
+      imageUrl: "https://images2.imgbox.com/db/80/RZjt8pNy_o.jpg",
     },
     {
       title: "Presença de movimentos sociais",
       text: "Diversas organizações populares e indígenas participarão, fortalecendo a luta por territórios e vida digna.",
-      imageUrl: "src/assets/pexels-life-matters-3043471-4614149.jpg",
+      imageUrl: "https://images2.imgbox.com/15/c1/v6zMXAfg_o.jpg",
     },
     {
       title: "Ações diretas pelo clima",
       text: "Serão apresentadas propostas de mobilização coletiva contra políticas ambientais destrutivas.",
-      imageUrl: "src/assets/pexels-kelly-4552859.jpg",
+      imageUrl: "https://images2.imgbox.com/b2/d6/2s4LAwla_o.jpg",
     },
   ];
 
@@ -183,7 +183,7 @@ export default function Home() {
 
           {/* Conteúdo Principal */}
           <div className="p-6 md:p-8">
-              <h1 className="text-3xl md:text-4xl font-extrabold text-green-800 mb-4">
+              <h1 className="text-3xl md:text-4xl font-bold text-green-700 mb-4">
               Encontro Anticapitalista pelo Clima e pelo Fim dos Genocídios
               </h1>
               <p className="text-lg text-gray-700 leading-relaxed">
@@ -215,179 +215,3 @@ export default function Home() {
     </>
   );
 }
-
-
-// import NewsCard from "../components/NewsCard";
-// import { motion } from "framer-motion";
-
-// export default function Home() {
-//   // URL da Imagem Principal (Substitua por sua imagem real de 900x450)
-//   const mainImageUrl = "src/assets/pexels-vincent-ma-janssen-2561628.jpg";
-
-//   // Adicionando a propriedade 'imageUrl' às notícias secundárias
-//   const outrasNoticias = [
-//     {
-//       title: "Atividades culturais e rodas de conversa",
-//       text: "O encontro contará com apresentações artísticas e espaços de debate sobre justiça climática e antirracismo.",
-//       imageUrl: "src/assets/pexels-life-matters-3043471-4614160.jpg", // Exemplo de URL
-//     },
-//     {
-//       title: "Presença de movimentos sociais",
-//       text: "Diversas organizações populares e indígenas participarão, fortalecendo a luta por territórios e vida digna.",
-//       imageUrl: "src/assets/pexels-life-matters-3043471-4614149.jpg", // Exemplo de URL
-//     },
-//     {
-//       title: "Ações diretas pelo clima",
-//       text: "Serão apresentadas propostas de mobilização coletiva contra políticas ambientais destrutivas.",
-//       imageUrl: "src/assets/pexels-kelly-4552859.jpg", // Exemplo de URL
-//     },
-//   ];
-
-//   return (
-//     <section className="max-w-5xl mx-auto px-4 py-8">
-//       {/* Notícia principal animada */}
-//       <motion.article
-//         initial={{ opacity: 0, y: 40 }}
-//         animate={{ opacity: 1, y: 0 }}
-//         transition={{ duration: 0.7 }}
-//         className="mb-12 bg-white rounded-xl shadow-xl overflow-hidden"
-//       >
-//         {/* Imagem Principal */}
-//         <div className="w-full h-auto max-h-96 overflow-hidden">
-//             <img
-//                 src={mainImageUrl}
-//                 alt="Imagem de destaque do Encontro"
-//                 className="w-full h-full object-cover"
-//                 onError={(e) => {
-//                     e.target.onerror = null; 
-//                     e.target.src="src/assets/pexels-vincent-ma-janssen-2561628.jpg";
-//                 }}
-//             />
-//         </div>
-
-//         {/* Conteúdo Principal */}
-//         <div className="p-6 md:p-8">
-//             <h1 className="text-3xl md:text-4xl font-extrabold text-green-800 mb-4">
-//             Encontro Anticapitalista pelo Clima e pelo Fim dos Genocídios
-//             </h1>
-//             <p className="text-lg text-gray-700 leading-relaxed">
-//             O Encontro Anticapitalista pelo Clima e pelo Fim dos Genocídios reúne
-//             ativistas, coletivos, cientistas e comunidades de todo o país em busca
-//             de alternativas ao sistema que destrói a vida. O evento será um espaço
-//             de articulação política e troca de experiências voltadas à construção
-//             de um futuro justo, ecológico e solidário.
-//             </p>
-//         </div>
-//       </motion.article>
-
-//       {/* Outras notícias */}
-//       {/* <h2 className="text-2xl font-bold text-gray-800 mb-6">Outras Destaques</h2> */}
-//       <div className="grid gap-6 md:grid-cols-3">
-//         {outrasNoticias.map((n, idx) => (
-//           <NewsCard 
-//             key={idx} 
-//             title={n.title} 
-//             text={n.text} 
-//             imageUrl={n.imageUrl} // Passando a URL da imagem para o componente
-//             delay={idx * 0.2} 
-//           />
-//         ))}
-//       </div>
-//     </section>
-//   );
-// }
-
-// import NewsCard from "../components/NewsCard";
-// import { motion } from "framer-motion";
-
-// export default function Home() {
-//   const outrasNoticias = [
-//     {
-//       title: "Atividades culturais e rodas de conversa",
-//       text: "O encontro contará com apresentações artísticas e espaços de debate sobre justiça climática e antirracismo.",
-//     },
-//     {
-//       title: "Presença de movimentos sociais",
-//       text: "Diversas organizações populares e indígenas participarão, fortalecendo a luta por territórios e vida digna.",
-//     },
-//     {
-//       title: "Ações diretas pelo clima",
-//       text: "Serão apresentadas propostas de mobilização coletiva contra políticas ambientais destrutivas.",
-//     },
-//   ];
-
-//   return (
-//     <section className="max-w-5xl mx-auto px-4 py-8">
-//       {/* Notícia principal animada */}
-//       <motion.article
-//         initial={{ opacity: 0, y: 40 }}
-//         animate={{ opacity: 1, y: 0 }}
-//         transition={{ duration: 0.7 }}
-//         className="mb-10"
-//       >
-//         <h1 className="text-3xl font-bold text-primary mb-4">
-//           Encontro Anticapitalista pelo Clima e pelo Fim dos Genocídios
-//         </h1>
-//         <p className="text-lg text-gray-700">
-//           O Encontro Anticapitalista pelo Clima e pelo Fim dos Genocídios reúne
-//           ativistas, coletivos, cientistas e comunidades de todo o país em busca
-//           de alternativas ao sistema que destrói a vida. O evento será um espaço
-//           de articulação política e troca de experiências voltadas à construção
-//           de um futuro justo, ecológico e solidário.
-//         </p>
-//       </motion.article>
-
-//       {/* Outras notícias */}
-//       <div className="grid gap-6 md:grid-cols-3">
-//         {outrasNoticias.map((n, idx) => (
-//           <NewsCard key={idx} title={n.title} text={n.text} delay={idx * 0.2} />
-//         ))}
-//       </div>
-//     </section>
-//   );
-// }
-
-
-// import NewsCard from "../components/NewsCard";
-
-// export default function Home() {
-//   const outrasNoticias = [
-//     {
-//       title: "Atividades culturais e rodas de conversa",
-//       text: "O encontro contará com apresentações artísticas e espaços de debate sobre justiça climática e antirracismo.",
-//     },
-//     {
-//       title: "Presença de movimentos sociais",
-//       text: "Diversas organizações populares e indígenas participarão, fortalecendo a luta por territórios e vida digna.",
-//     },
-//     {
-//       title: "Ações diretas pelo clima",
-//       text: "Serão apresentadas propostas de mobilização coletiva contra políticas ambientais destrutivas.",
-//     },
-//   ];
-
-//   return (
-//     <section className="max-w-5xl mx-auto px-4 py-8">
-//       {/* Notícia principal */}
-//       <article className="mb-10">
-//         <h1 className="text-3xl font-bold text-primary mb-4">
-//           Encontro Anticapitalista pelo Clima e pelo Fim dos Genocídios
-//         </h1>
-//         <p className="text-lg text-gray-700">
-//           O Encontro Anticapitalista pelo Clima e pelo Fim dos Genocídios reúne
-//           ativistas, coletivos, cientistas e comunidades de todo o país em busca
-//           de alternativas ao sistema que destrói a vida. O evento será um espaço
-//           de articulação política e troca de experiências voltadas à construção
-//           de um futuro justo, ecológico e solidário.
-//         </p>
-//       </article>
-
-//       {/* Outras notícias */}
-//       <div className="grid gap-6 md:grid-cols-3">
-//         {outrasNoticias.map((n, idx) => (
-//           <NewsCard key={idx} title={n.title} text={n.text} />
-//         ))}
-//       </div>
-//     </section>
-//   );
-// }

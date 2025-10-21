@@ -34,30 +34,3 @@ export default function NewsCard({ title, text, imageUrl, delay = 0 }) {
     </motion.div>
   );
 }
-
-// import { motion } from "framer-motion";
-
-// export default function NewsCard({ title, text, delay = 0 }) {
-//   return (
-//     <motion.div
-//       initial={{ opacity: 0, y: 30 }}
-//       whileInView={{ opacity: 1, y: 0 }}
-//       transition={{ duration: 0.6, delay }}
-//       viewport={{ once: true }}
-//       className="bg-green-50 border border-green-200 rounded-xl p-4 shadow hover:shadow-lg transition"
-//     >
-//       <h2 className="text-xl font-semibold text-primary mb-2">{title}</h2>
-//       <p className="text-gray-700 text-sm">{text}</p>
-//     </motion.div>
-//   );
-// }
-
-
-// export default function NewsCard({ title, text }) {
-//   return (
-//     <div className="bg-green-50 border border-green-200 rounded-xl p-4 shadow hover:shadow-lg transition">
-//       <h2 className="text-xl font-semibold text-primary mb-2">{title}</h2>
-//       <p className="text-gray-700 text-sm">{text}</p>
-//     </div>
-//   );
-// }

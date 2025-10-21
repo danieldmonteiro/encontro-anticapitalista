@@ -62,7 +62,7 @@ export default function Contato() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           // CLASSE ALTERADA AQUI: de text-gray-800 para text-green-700
-          className="text-4xl font-extrabold text-green-700 text-center mb-10"
+          className="text-3xl font-bold text-green-700 text-center mb-10"
         >
           Fale Conosco
         </motion.h1>
@@ -124,62 +124,3 @@ export default function Contato() {
     </div>
   );
 }
-
-
-// import { useForm } from "react-hook-form";
-// import { motion } from "framer-motion";
-
-// export default function Contato() {
-//   const { register, handleSubmit, reset } = useForm();
-
-//   const onSubmit = (data) => {
-//     alert(`Mensagem enviada!\n\nNome: ${data.nome}\nE-mail: ${data.email}`);
-//     reset();
-//   };
-
-//   return (
-//     <section className="max-w-3xl mx-auto px-4 py-12">
-//       <motion.h1
-//         initial={{ opacity: 0, y: -20 }}
-//         animate={{ opacity: 1, y: 0 }}
-//         transition={{ duration: 0.6 }}
-//         className="text-3xl font-bold text-primary text-center mb-8"
-//       >
-//         Fale Conosco
-//       </motion.h1>
-
-//       <motion.form
-//         onSubmit={handleSubmit(onSubmit)}
-//         className="bg-green-50 border border-green-200 rounded-xl shadow p-6 flex flex-col gap-4"
-//         initial={{ opacity: 0 }}
-//         animate={{ opacity: 1 }}
-//         transition={{ delay: 0.2 }}
-//       >
-//         <input
-//           {...register("nome", { required: true })}
-//           placeholder="Seu nome"
-//           className="p-3 border border-green-300 rounded focus:outline-none focus:ring-2 focus:ring-primary"
-//         />
-//         <input
-//           {...register("email", { required: true })}
-//           placeholder="Seu e-mail"
-//           type="email"
-//           className="p-3 border border-green-300 rounded focus:outline-none focus:ring-2 focus:ring-primary"
-//         />
-//         <textarea
-//           {...register("mensagem", { required: true })}
-//           placeholder="Sua mensagem"
-//           rows={5}
-//           className="p-3 border border-green-300 rounded focus:outline-none focus:ring-2 focus:ring-primary"
-//         ></textarea>
-
-//         <button
-//           type="submit"
-//           className="bg-primary text-white font-semibold py-3 rounded hover:bg-green-700 transition"
-//         >
-//           Enviar
-//         </button>
-//       </motion.form>
-//     </section>
-//   );
-// }
